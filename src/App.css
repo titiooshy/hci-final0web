@@ -172,29 +172,38 @@ a {
    IMAGE PLACEHOLDERS
 ========================= */
 
-.image-placeholder {
-  min-height: 230px;
+/* PROJECT IMAGE WITH CAPTION */
+
+.project-figure {
+  width: 100%;
+  margin: 0;
+}
+
+.project-figure img {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
   background: var(--surface);
-  border: 1px dashed #506366;
+  border: 1px solid var(--border);
+}
+
+.project-figure figcaption {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  color: var(--accent);
-  text-align: center;
-  padding: 20px;
+  gap: 8px;
+  padding: 18px 0;
 }
 
-.image-placeholder p {
+.project-figure figcaption strong {
   color: var(--text);
-  margin: 0;
-  font-weight: 700;
+  font-size: 14px;
 }
 
-.image-placeholder span {
+.project-figure figcaption span {
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
+  line-height: 1.7;
 }
 
 /* =========================
@@ -310,6 +319,26 @@ a {
   font-size: 14px;
   line-height: 1.9;
   margin-bottom: 30px;
+}
+
+.literature-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.literature-content > p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  margin: 0;
+}
+
+@media (max-width: 650px) {
+  .literature-content {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Focus Group */
@@ -454,17 +483,13 @@ a {
    FINAL SOLUTION
 ========================= */
 
-.solution-intro {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 30px;
-  margin-bottom: 35px;
+.solution {
+  background: var(--background);
 }
 
-.solution-intro h3 {
-  font-size: 30px;
-  line-height: 1.3;
+.solution-intro {
+  max-width: 850px;
+  margin-bottom: 35px;
 }
 
 .solution-intro p {
@@ -473,34 +498,70 @@ a {
   font-size: 14px;
 }
 
-.text-link {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--accent);
-  white-space: nowrap;
-  font-size: 13px;
-}
-
-.large-image {
+.solution .large-image {
+  width: 100%;
   min-height: 430px;
+  margin-bottom: 35px;
 }
 
 .feature-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
   margin-top: 35px;
 }
 
+.feature-grid > div {
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.feature-grid > div:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
 .feature-grid h3 {
+  color: var(--text);
   font-size: 17px;
+  margin: 0 0 14px;
 }
 
 .feature-grid p {
   color: var(--muted);
   font-size: 13px;
   line-height: 1.8;
+  margin: 0;
+}
+
+/* GitHub Button */
+
+.solution-figma-link {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.github-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 24px;
+  background: var(--accent);
+  color: var(--background);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.github-button:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
 }
 
 /* =========================
@@ -553,6 +614,29 @@ a {
   color: var(--muted);
   line-height: 1.9;
   font-size: 14px;
+}
+
+.reflection-content h4 {
+  color: var(--accent);
+  font-size: 15px;
+  margin: 30px 0 15px;
+}
+
+.reflection-content ul {
+  padding-left: 22px;
+  margin-bottom: 25px;
+}
+
+.reflection-content li {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 12px;
+  padding-left: 5px;
+}
+
+.reflection-content li strong {
+  color: var(--text);
 }
 
 /* =========================
@@ -620,6 +704,14 @@ a {
   .process-item .image-placeholder {
     grid-column: 2;
   }
+
+  .feature-grid {
+  grid-template-columns: 1fr;
+}
+
+.github-button {
+  width: 100%;
+}
 }
 
 /* =========================
