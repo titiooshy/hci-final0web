@@ -11,7 +11,7 @@ import "./App.css";
 
 const sections = [
   { id: "project-mission", label: "Project Mission" },
-  { id: "research", label: "Research" },
+  { id: "research", label: "User Group & Research" },
   { id: "process", label: "Design Process" },
   { id: "solution", label: "Final Design" },
   { id: "testing", label: "Testing" },
@@ -45,8 +45,8 @@ function App() {
       {/* NAVIGATION */}
       <header className="header">
         <a href="#home" className="logo">
-          <span className="logo-mark">V</span>
-          <span>VibeBlocks · Human Computer Interaction</span>
+          <span className="logo-mark">HCI</span>
+          <span>Franklin W. Olin College of Engineering · Human Computer Interaction Fall 2026</span>
         </a>
 
         <nav>
@@ -64,7 +64,7 @@ function App() {
         <section className="hero" id="home">
           <div className="hero-content">
             <span className="eyebrow">
-              FRANKLIN W. OLIN COLLEGE OF ENGINEERING · FALL 2026
+              NAVYA TIWARI · DAVID BARSOUM · LEA VOYTOVYCH · TITILAYO OSHINOWO
             </span>
 
             <h1>
@@ -82,8 +82,8 @@ function App() {
                 Explore the project <ArrowDown size={16} />
               </a>
 
-              <a href="#reflection" className="secondary-button">
-                Our reflection <ArrowUpRight size={16} />
+              <a href="https://github.com/flipper-slipper/tldn" className="secondary-button">
+                Our Project on GitHub <ArrowUpRight size={16} />
               </a>
             </div>
           </div>
@@ -200,7 +200,7 @@ function App() {
     <figure className="project-figure">
       <img
         src={`${import.meta.env.BASE_URL}images/acm.jpg`}
-        alt="Visual overview of the literature review"
+        alt="Logo of ACM"
       />
     </figure>
   </div>
@@ -418,7 +418,7 @@ function App() {
               <figure className="project-figure">
   <img
     src={`${import.meta.env.BASE_URL}images/early.png`}
-    alt="Project inspiration and problem space"
+    alt="Project inspiration and mood board"
   />
   <figcaption>
     <strong>Early Ideation</strong>
@@ -449,7 +449,7 @@ function App() {
               <figure className="project-figure">
   <img
     src={`${import.meta.env.BASE_URL}images/low.png`}
-    alt="Project inspiration and problem space"
+    alt="Project low-fidelity prototype"
   />
   <figcaption>
     <strong>Low-Fidelity Wireframe</strong>
@@ -483,7 +483,7 @@ function App() {
               <figure className="project-figure">
   <img
     src={`${import.meta.env.BASE_URL}images/medium.png`}
-    alt="Project inspiration and problem space"
+    alt="Project medium-fidelity prototype"
   />
   <figcaption>
     <strong>Medium-Fidelity Prototype</strong>
@@ -512,7 +512,7 @@ function App() {
               <figure className="project-figure">
   <img
     src={`${import.meta.env.BASE_URL}images/high.png`}
-    alt="Project inspiration and problem space"
+    alt="Project high-fidelity prototype"
   />
   <figcaption>
     <strong>High-Fidelity Prototype</strong>
@@ -606,7 +606,7 @@ function App() {
 
   <div className="solution-figma-link">
     <a
-      href="YOUR_GITHUB_REPOSITORY_URL"
+      href="https://github.com/flipper-slipper/tldn"
       target="_blank"
       rel="noreferrer"
       className="github-button"
@@ -628,7 +628,12 @@ function App() {
           />
 
           <div className="testing-grid">
-            <ImagePlaceholder label="User testing photographs" />
+            <figure className="project-figure">
+  <img
+    src={`${import.meta.env.BASE_URL}images/test.png`}
+    alt="User Testing out VibeBlocks"
+  />
+</figure>
 
             <div>
               <span className="small-heading">WHAT WE LEARNED</span>
@@ -703,13 +708,6 @@ function App() {
       <li>We integrated feedback from users, based on things like issues with usability and formatting.</li>
     </ul>
   </div>
-
-  <figure className="project-figure">
-  <img
-    src={`${import.meta.env.BASE_URL}images/team.png`}
-    alt="Team Photo"
-  />
-</figure>
 </section>
 
       </main>
@@ -717,9 +715,9 @@ function App() {
       {/* FOOTER */}
       <footer className="footer">
         <div>
-          <span className="logo-mark">H</span>
-          <h3>Human-Centered Design</h3>
-          <p>Olin College of Engineering · Fall 2025</p>
+          <span className="logo-mark">HCI</span>
+          <h3>Human Computer Interaction</h3>
+          <p>Franklin W. Olin College of Engineering · Fall 2026</p>
         </div>
 
         <a href="#home">

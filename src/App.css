@@ -64,8 +64,8 @@ a {
 .logo-mark {
   display: grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
+  width: 37px;
+  height: 37px;
   border: 1px solid var(--accent);
   color: var(--accent);
   font-size: 18px;
