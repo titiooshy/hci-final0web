@@ -78,7 +78,7 @@ function App() {
             </p>
 
             <div className="hero-buttons">
-              <a href="#overview" className="primary-button">
+              <a href="#project-mission" className="primary-button">
                 Explore the project <ArrowDown size={16} />
               </a>
 
@@ -530,7 +530,7 @@ function App() {
 <section className="section solution" id="solution">
   <SectionHeading
     number="04"
-    title="The Final Solution"
+    title="The Final Design"
     subtitle="Meet VibeBlocks."
   />
 
