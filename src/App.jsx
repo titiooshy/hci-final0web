@@ -620,37 +620,70 @@ function App() {
 </section>
 
         {/* TESTING */}
-        <section className="section testing" id="testing">
-          <SectionHeading
-            number="05"
-            title="Testing & Evaluation"
-            subtitle="Learning from users and improving our design."
-          />
-
-          <div className="testing-grid">
-            <figure className="project-figure">
-  <img
-    src={`${import.meta.env.BASE_URL}images/test.png`}
-    alt="User Testing out VibeBlocks"
+<section className="section testing" id="testing">
+  <SectionHeading
+    number="05"
+    title="Testing & Evaluation"
+    subtitle="Learning from users and improving our design."
   />
-</figure>
 
-            <div>
-              <span className="small-heading">WHAT WE LEARNED</span>
-              <h3>Testing helped us understand what worked.</h3>
-              <p>
-                Describe your testing methods, participant feedback,
-                observations, and the changes you made afterward.
-              </p>
+  <div className="testing-grid">
+    <figure className="project-figure">
+      <img
+        src={`${import.meta.env.BASE_URL}images/tests.png`}
+        alt="User Testing out VibeBlocks"
+      />
+    </figure>
 
-              <ul>
-                <li>Important observation one</li>
-                <li>Important observation two</li>
-                <li>Important observation three</li>
-              </ul>
-            </div>
-          </div>
-        </section>
+    <div>
+      <span className="small-heading">WHAT WE LEARNED</span>
+      <h3>Testing helped us understand what worked.</h3>
+      <p>
+        We tested VibeBlocks with four participants to explore how
+        people approach an unfamiliar JavaScript library using
+        VibeBlocks compared to ChatGPT alone. Each participant used
+        both interfaces with either Day.js or date-fns, allowing us
+        to compare code exploration, task completion, and efficiency.
+      </p>
+
+      <ul>
+        <li>
+          <strong>Code Exploration:</strong> Three participants opened
+          individual blocks to understand a function before editing it.
+        </li>
+        <li>
+          <strong>AI Assistance:</strong> Three of four participants
+          asked the AI for help while working with blocks, showing how
+          AI assistance can support code exploration.
+        </li>
+        <li>
+          <strong>Navigation Challenges:</strong> Participants sometimes
+          struggled to find where to start or locate the surrounding
+          code beyond an individual block.
+        </li>
+      </ul>
+
+      <span className="small-heading">WHAT WE EVALUATED</span>
+      <p>
+        We tracked task completion times, participant interactions,
+        feature usage, and comprehension scores. We also examined
+        how participants explored files, inspected blocks, edited
+        code, and used AI assistance. Our small sample helped identify
+        usability opportunities rather than draw conclusions about
+        developers broadly.
+      </p>
+
+      <span className="small-heading">WHAT WE WOULD IMPROVE</span>
+      <p>
+        We would add a guided starting point, make switching between
+        individual blocks and full files easier, and clarify how to
+        edit and run code and understand the effects of changes.
+        Participant feedback will help us prioritize these improvements.
+      </p>
+
+    </div>
+  </div>
+</section>
 
         {/* REFLECTION */}
         <section className="section reflection" id="reflection">
