@@ -511,7 +511,7 @@ function App() {
               </div>
               <figure className="project-figure">
   <img
-    src={`${import.meta.env.BASE_URL}images/high.png`}
+    src={`${import.meta.env.BASE_URL}images/image.png`}
     alt="Project high-fidelity prototype"
   />
   <figcaption>
@@ -546,7 +546,7 @@ function App() {
 
   <figure className="project-figure">
   <img
-    src={`${import.meta.env.BASE_URL}images/vibeblocks.png`}
+    src={`${import.meta.env.BASE_URL}images/image.png`}
     alt="VibeBlocks final interface"
   />
 </figure>
@@ -630,7 +630,7 @@ function App() {
   <div className="testing-grid">
     <figure className="project-figure">
       <img
-        src={`${import.meta.env.BASE_URL}images/tests.png`}
+        src={`${import.meta.env.BASE_URL}images/tester.png`}
         alt="User Testing out VibeBlocks"
       />
     </figure>
